@@ -1,0 +1,11 @@
+# Blank issues stay enabled on purpose: if none of the forms fit, writing a
+# paragraph is always allowed. A form should never be the reason someone
+# stays quiet.
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Question, idea, or "I don't know where to start"
+    url: https://github.com/orgs/Evo-Cucei/discussions
+    about: Ask anything — including basic git and setup questions. No such thing as too simple.
+  - name: 🔐 Security or leaked credential
+    url: https://github.com/Evo-Cucei/.github/blob/main/SECURITY.md
+    about: Do not open a public issue — follow the security policy instead.

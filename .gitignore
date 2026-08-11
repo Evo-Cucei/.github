@@ -1,0 +1,11 @@
+# Local tooling
+.vscode/
+.idea/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Banner rendering scratch
+*.pyc
+__pycache__/

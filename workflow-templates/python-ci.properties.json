@@ -1,0 +1,7 @@
+{
+  "name": "Evo-Cucei Python CI",
+  "description": "Lint with Ruff and test with pytest on Python 3.10 and 3.12, plus a non-blocking reminder to add CITATION.cff.",
+  "iconName": "octicon beaker",
+  "categories": ["Python", "Continuous integration"],
+  "filePatterns": ["^pyproject.toml$", "^requirements.txt$", "^setup.py$"]
+}

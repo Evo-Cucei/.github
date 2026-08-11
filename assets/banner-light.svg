@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 360" width="1280" height="360" role="img" aria-label="Evo-Cucei — Evolutionary Computation and Artificial Intelligence Research Group, CUCEI, Universidad de Guadalajara">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0.0" stop-color="#A855F7"/><stop offset="0.28" stop-color="#6366F1"/><stop offset="0.52" stop-color="#2563EB"/><stop offset="0.74" stop-color="#06B6D4"/><stop offset="1.0" stop-color="#10B981"/></linearGradient>
+<linearGradient id="gv" x1="0" y1="0" x2="0" y2="1"><stop offset="0.0" stop-color="#A855F7"/><stop offset="0.28" stop-color="#6366F1"/><stop offset="0.52" stop-color="#2563EB"/><stop offset="0.74" stop-color="#06B6D4"/><stop offset="1.0" stop-color="#10B981"/></linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#835EF4" stop-opacity="0.9"/><stop offset="0.45" stop-color="#08B7C1" stop-opacity="0.45"/><stop offset="1" stop-color="#E3E7EF" stop-opacity="0"/></linearGradient>
+<radialGradient id="halo" cx="0.5" cy="0.5" r="0.5"><stop offset="0" stop-color="#3764ED" stop-opacity="0.14"/><stop offset="1" stop-color="#3764ED" stop-opacity="0"/></radialGradient>
+<filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="soft" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="3.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<style>@keyframes pulse{0%,100%{opacity:.55;transform:scale(.88)}50%{opacity:1;transform:scale(1.12)}}@keyframes breathe{0%,100%{opacity:.75}50%{opacity:1}}@keyframes converge{0%{transform:translate(0,0);opacity:0}12%{opacity:1}88%{opacity:.55}100%{transform:translate(var(--dx),var(--dy));opacity:0}}.n{transform-box:fill-box;transform-origin:center;animation:pulse 3.6s ease-in-out infinite}.t{animation:breathe 4.2s ease-in-out infinite}.s{animation:converge 11s ease-in-out infinite}@media (prefers-reduced-motion:reduce){.n,.t,.s{animation:none}.s{opacity:.5}}</style>
+</defs>
+<rect width="1280" height="360" fill="#FFFFFF"/>
+<ellipse cx="226" cy="180" rx="330" ry="230" fill="url(#halo)"/>
+<g opacity="0.34">
+<circle class="s" cx="428.6" cy="71.1" r="1.86" fill="#5565F0" style="--dx:-23.4px;--dy:6.3px;animation-delay:3.29s"/>
+<circle class="s" cx="109.6" cy="182.3" r="1.11" fill="#935AF5" style="--dx:6.8px;--dy:-0.2px;animation-delay:0.82s"/>
+<circle class="s" cx="549.4" cy="282.0" r="2.00" fill="#3C64ED" style="--dx:-19.9px;--dy:-7.6px;animation-delay:8.53s"/>
+<circle class="s" cx="732.5" cy="147.8" r="2.37" fill="#1E77E6" style="--dx:-78.1px;--dy:1.8px;animation-delay:2.61s"/>
+<circle class="s" cx="213.1" cy="60.8" r="1.29" fill="#7F5FF3" style="--dx:1.9px;--dy:16.7px;animation-delay:5.23s"/>
+<circle class="s" cx="806.7" cy="140.2" r="1.10" fill="#158DDF" style="--dx:-62.9px;--dy:2.3px;animation-delay:1.85s"/>
+<circle class="s" cx="856.5" cy="157.4" r="1.73" fill="#109BDB" style="--dx:-52.5px;--dy:2.6px;animation-delay:2.70s"/>
+<circle class="s" cx="993.3" cy="242.1" r="1.84" fill="#07B6C9" style="--dx:-58.2px;--dy:-7.0px;animation-delay:7.88s"/>
+<circle class="s" cx="915.3" cy="113.8" r="1.67" fill="#0AADD7" style="--dx:-107.2px;--dy:4.2px;animation-delay:6.81s"/>
+<circle class="s" cx="222.4" cy="176.6" r="2.22" fill="#7D60F3" style="--dx:0.7px;--dy:0.4px;animation-delay:5.16s"/>
+<circle class="s" cx="1090.6" cy="121.9" r="1.93" fill="#0AB7B0" style="--dx:-108.1px;--dy:6.7px;animation-delay:4.11s"/>
+<circle class="s" cx="1048.0" cy="318.7" r="1.10" fill="#09B7BB" style="--dx:-82.9px;--dy:-17.1px;animation-delay:6.31s"/>
+<circle class="s" cx="816.6" cy="333.8" r="1.62" fill="#148FDF" style="--dx:-81.5px;--dy:-12.5px;animation-delay:6.02s"/>
+<circle class="s" cx="67.1" cy="168.0" r="1.09" fill="#9B58F6" style="--dx:11.6px;--dy:0.8px;animation-delay:6.91s"/>
+<circle class="s" cx="195.2" cy="101.3" r="1.13" fill="#825EF4" style="--dx:3.8px;--dy:11.5px;animation-delay:4.04s"/>
+<circle class="s" cx="699.3" cy="299.6" r="1.45" fill="#216DE8" style="--dx:-64.9px;--dy:-17.3px;animation-delay:3.74s"/>
+<circle class="s" cx="470.5" cy="299.9" r="1.28" fill="#4C65EF" style="--dx:-36.4px;--dy:-8.0px;animation-delay:2.09s"/>
+<circle class="s" cx="320.0" cy="175.3" r="1.01" fill="#6A64F2" style="--dx:-9.6px;--dy:0.4px;animation-delay:3.77s"/>
+<circle class="s" cx="483.1" cy="200.7" r="1.82" fill="#4A65EF" style="--dx:-38.3px;--dy:-2.6px;animation-delay:5.56s"/>
+<circle class="s" cx="851.4" cy="40.8" r="2.40" fill="#119ADC" style="--dx:-91.7px;--dy:18.9px;animation-delay:7.18s"/>
+<circle class="s" cx="510.9" cy="148.5" r="1.10" fill="#4465EE" style="--dx:-16.9px;--dy:3.8px;animation-delay:0.61s"/>
+<circle class="s" cx="290.5" cy="74.6" r="1.00" fill="#7063F2" style="--dx:-4.8px;--dy:5.9px;animation-delay:1.36s"/>
+<circle class="s" cx="161.8" cy="137.4" r="1.98" fill="#895DF4" style="--dx:3.9px;--dy:6.2px;animation-delay:1.34s"/>
+<circle class="s" cx="342.7" cy="132.4" r="2.36" fill="#6665F1" style="--dx:-9.6px;--dy:3.0px;animation-delay:8.94s"/>
+<circle class="s" cx="599.2" cy="175.0" r="1.55" fill="#3264EC" style="--dx:-21.6px;--dy:0.3px;animation-delay:2.38s"/>
+<circle class="s" cx="1034.6" cy="74.4" r="1.85" fill="#09B7BE" style="--dx:-42.0px;--dy:16.3px;animation-delay:1.32s"/>
+<circle class="s" cx="691.8" cy="32.4" r="2.38" fill="#226BE9" style="--dx:-49.3px;--dy:23.3px;animation-delay:6.27s"/>
+<circle class="s" cx="353.3" cy="138.4" r="1.85" fill="#6466F1" style="--dx:-8.0px;--dy:5.6px;animation-delay:7.01s"/>
+<circle class="s" cx="435.6" cy="93.6" r="2.36" fill="#5365EF" style="--dx:-27.8px;--dy:13.7px;animation-delay:7.25s"/>
+<circle class="s" cx="1022.0" cy="254.8" r="1.57" fill="#08B7C1" style="--dx:-58.9px;--dy:-8.0px;animation-delay:0.26s"/>
+<circle class="s" cx="73.5" cy="111.2" r="2.53" fill="#9A58F6" style="--dx:12.8px;--dy:8.7px;animation-delay:4.03s"/>
+<circle class="s" cx="1164.4" cy="332.3" r="1.35" fill="#0DB89E" style="--dx:-144.0px;--dy:-13.7px;animation-delay:2.04s"/>
+<circle class="s" cx="276.0" cy="87.8" r="2.34" fill="#7362F2" style="--dx:-4.8px;--dy:13.7px;animation-delay:4.32s"/>
+<circle class="s" cx="823.6" cy="273.5" r="2.46" fill="#1492DE" style="--dx:-34.9px;--dy:-11.5px;animation-delay:7.04s"/>
+<circle class="s" cx="940.2" cy="173.1" r="1.53" fill="#07B4D5" style="--dx:-49.0px;--dy:0.9px;animation-delay:7.21s"/>
+<circle class="s" cx="1206.0" cy="147.5" r="2.16" fill="#0EB893" style="--dx:-91.3px;--dy:5.0px;animation-delay:1.53s"/>
+<circle class="s" cx="192.4" cy="71.2" r="1.23" fill="#835EF4" style="--dx:6.5px;--dy:15.1px;animation-delay:7.44s"/>
+<circle class="s" cx="1216.4" cy="229.1" r="1.21" fill="#0EB891" style="--dx:-86.8px;--dy:-5.4px;animation-delay:0.13s"/>
+<circle class="s" cx="1205.1" cy="226.7" r="1.69" fill="#0EB894" style="--dx:-104.6px;--dy:-7.1px;animation-delay:7.85s"/>
+<circle class="s" cx="1031.4" cy="89.8" r="1.38" fill="#09B7BF" style="--dx:-61.8px;--dy:7.4px;animation-delay:5.28s"/>
+<circle class="s" cx="351.2" cy="154.7" r="1.57" fill="#6466F1" style="--dx:-7.4px;--dy:3.8px;animation-delay:4.12s"/>
+<circle class="s" cx="740.0" cy="306.1" r="1.80" fill="#1D79E5" style="--dx:-48.5px;--dy:-19.0px;animation-delay:4.79s"/>
+<circle class="s" cx="668.2" cy="29.8" r="1.01" fill="#2564EB" style="--dx:-42.5px;--dy:10.5px;animation-delay:7.19s"/>
+<circle class="s" cx="246.8" cy="171.7" r="1.52" fill="#7861F3" style="--dx:-1.4px;--dy:0.9px;animation-delay:4.67s"/>
+<circle class="s" cx="706.5" cy="268.7" r="1.40" fill="#206FE8" style="--dx:-29.0px;--dy:-9.9px;animation-delay:2.49s"/>
+<circle class="s" cx="966.7" cy="182.4" r="2.46" fill="#07B6CF" style="--dx:-81.7px;--dy:-0.3px;animation-delay:3.99s"/>
+</g>
+<g filter="url(#glow)" opacity="1.0">
+<path d="M178.0 106.0 H314.0" stroke="#9959F6" stroke-width="9" stroke-linecap="round" fill="none"/>
+<circle class="n" cx="314.0" cy="106.0" r="21" fill="#9959F6" style="animation-delay:0.11s"/>
+<circle cx="178.0" cy="106.0" r="6" fill="#9959F6" opacity="0.85"/>
+<path d="M186.0 182.0 H304.0" stroke="#3464EC" stroke-width="9" stroke-linecap="round" fill="none"/>
+<circle class="n" cx="304.0" cy="182.0" r="22" fill="#3464EC" style="animation-delay:0.83s"/>
+<circle cx="186.0" cy="182.0" r="6" fill="#3464EC" opacity="0.85"/>
+<path d="M192.0 256.0 H324.0" stroke="#0DB89B" stroke-width="9" stroke-linecap="round" fill="none"/>
+<circle class="n" cx="324.0" cy="256.0" r="25" fill="#0DB89B" style="animation-delay:1.66s"/>
+<circle cx="192.0" cy="256.0" r="6" fill="#0DB89B" opacity="0.85"/>
+<circle class="n" cx="226.9" cy="72.3" r="8.15" fill="#A855F7" style="animation-delay:0.00s"/>
+<circle class="n" cx="214.9" cy="69.6" r="9.70" fill="#A157F6" style="animation-delay:0.08s"/>
+<circle class="n" cx="202.6" cy="68.2" r="11.16" fill="#9959F6" style="animation-delay:0.16s"/>
+<circle class="n" cx="190.3" cy="68.1" r="12.52" fill="#925BF5" style="animation-delay:0.24s"/>
+<circle class="n" cx="178.1" cy="69.4" r="12.70" fill="#8A5CF4" style="animation-delay:0.32s"/>
+<circle class="n" cx="166.0" cy="72.1" r="12.40" fill="#835EF4" style="animation-delay:0.39s"/>
+<circle class="n" cx="154.4" cy="76.0" r="12.10" fill="#7B60F3" style="animation-delay:0.47s"/>
+<circle class="n" cx="143.2" cy="81.2" r="11.79" fill="#7462F2" style="animation-delay:0.55s"/>
+<circle class="n" cx="132.7" cy="87.6" r="11.48" fill="#6C64F2" style="animation-delay:0.63s"/>
+<circle class="n" cx="122.9" cy="95.1" r="11.17" fill="#6566F1" style="animation-delay:0.71s"/>
+<circle class="n" cx="114.0" cy="103.7" r="10.86" fill="#5D66F0" style="animation-delay:0.79s"/>
+<circle class="n" cx="106.2" cy="113.1" r="10.55" fill="#5565F0" style="animation-delay:0.87s"/>
+<circle class="n" cx="99.4" cy="123.4" r="10.23" fill="#4D65EF" style="animation-delay:0.95s"/>
+<circle class="n" cx="93.7" cy="134.3" r="9.91" fill="#4665EE" style="animation-delay:1.02s"/>
+<circle class="n" cx="89.3" cy="145.8" r="9.59" fill="#3E64ED" style="animation-delay:1.10s"/>
+<circle class="n" cx="86.2" cy="157.8" r="9.27" fill="#3664ED" style="animation-delay:1.18s"/>
+<circle class="n" cx="84.5" cy="169.9" r="8.94" fill="#2E63EC" style="animation-delay:1.26s"/>
+<circle class="n" cx="84.0" cy="182.3" r="8.62" fill="#2663EB" style="animation-delay:1.34s"/>
+<circle class="n" cx="84.9" cy="194.5" r="8.28" fill="#216DE8" style="animation-delay:1.42s"/>
+<circle class="n" cx="87.2" cy="206.6" r="7.95" fill="#1D78E5" style="animation-delay:1.50s"/>
+<circle class="n" cx="90.8" cy="218.4" r="7.61" fill="#1983E2" style="animation-delay:1.58s"/>
+<circle class="n" cx="95.6" cy="229.7" r="7.27" fill="#158FDF" style="animation-delay:1.65s"/>
+<circle class="n" cx="101.7" cy="240.5" r="6.92" fill="#109ADC" style="animation-delay:1.73s"/>
+<circle class="n" cx="108.9" cy="250.4" r="6.57" fill="#0CA6D8" style="animation-delay:1.81s"/>
+<circle class="n" cx="117.2" cy="259.6" r="6.21" fill="#08B1D5" style="animation-delay:1.89s"/>
+<circle class="n" cx="126.4" cy="267.7" r="5.85" fill="#07B6CE" style="animation-delay:1.97s"/>
+<circle class="n" cx="136.4" cy="274.9" r="5.48" fill="#08B7C5" style="animation-delay:2.05s"/>
+<circle class="n" cx="147.2" cy="280.8" r="5.10" fill="#09B7BB" style="animation-delay:2.13s"/>
+<circle class="n" cx="158.6" cy="285.6" r="4.71" fill="#0AB7B1" style="animation-delay:2.21s"/>
+<circle class="n" cx="170.4" cy="289.0" r="4.31" fill="#0BB8A8" style="animation-delay:2.28s"/>
+<circle class="n" cx="182.5" cy="291.2" r="3.90" fill="#0DB89E" style="animation-delay:2.36s"/>
+<circle class="n" cx="194.8" cy="292.0" r="3.46" fill="#0EB894" style="animation-delay:2.44s"/>
+<circle class="n" cx="207.1" cy="291.4" r="2.99" fill="#0FB98B" style="animation-delay:2.52s"/>
+<circle class="n" cx="219.3" cy="289.6" r="2.40" fill="#10B981" style="animation-delay:2.60s"/>
+</g>
+<g font-family="'Helvetica Neue',Helvetica,Arial,'Liberation Sans',sans-serif">
+<text x="424" y="112" fill="#5A6274" font-size="16" font-weight="700" letter-spacing="5.5">UNIVERSIDAD DE GUADALAJARA · CUCEI</text>
+<text class="t" x="424" y="206" fill="url(#g)" font-size="94" font-weight="700" letter-spacing="-1">EVO-CUCEI</text>
+<rect x="424" y="232" width="766" height="2.5" fill="url(#rule)"/>
+<text x="424" y="276" fill="#0B0D12" font-size="25" font-weight="500">Evolutionary Computation &amp; Artificial Intelligence Research Group</text>
+<text x="424" y="308" fill="#5A6274" font-size="17" font-weight="400" letter-spacing="0.4">Metaheuristics · Deep Learning · LLMs · Explainability · Image Processing · Computer Vision</text>
+</g>
+</svg>

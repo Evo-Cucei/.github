@@ -1,0 +1,45 @@
+# Citation File Format — copy to the root of every Evo-Cucei repository.
+# GitHub reads this and renders a "Cite this repository" button with ready
+# BibTeX and APA. Validate with: pipx run cffconvert --validate
+# Reference: https://citation-file-format.github.io/
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "<Repository Title>"
+abstract: "<One or two sentences: what this software does.>"
+type: software
+version: "0.1.0"
+date-released: "YYYY-MM-DD"
+license: MIT
+repository-code: "https://github.com/Evo-Cucei/<repo>"
+url: "https://github.com/Evo-Cucei"
+
+authors:
+  - family-names: "Oliva Navarro"
+    given-names: "Diego Alberto"
+    affiliation: "DIVTIC, CUCEI, Universidad de Guadalajara"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "<Family Names>"
+    given-names: "<Given Names>"
+    affiliation: "DIVTIC, CUCEI, Universidad de Guadalajara"
+
+keywords:
+  - evolutionary computation
+  - metaheuristics
+  - machine learning
+
+# If this repository accompanies a publication, uncomment the block below.
+# GitHub will then show the paper as the preferred citation instead of the software.
+#
+# preferred-citation:
+#   type: article
+#   title: "<Paper Title>"
+#   authors:
+#     - family-names: "Oliva Navarro"
+#       given-names: "Diego Alberto"
+#   journal: "<Journal Name>"
+#   year: 2026
+#   volume: 1
+#   start: 1
+#   end: 20
+#   doi: "10.xxxx/xxxxx"

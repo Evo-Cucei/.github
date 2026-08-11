@@ -1,0 +1,34 @@
+name: 🐛 Bug report
+description: Something in the code is broken or behaves incorrectly.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Fill in what you can. An incomplete report is much better than no report —
+        we will ask for the rest.
+
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you expected, and what you got instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: repro
+    attributes:
+      label: How to reproduce it
+      description: The command or the smallest script that shows the problem.
+      render: shell
+
+  - type: textarea
+    id: env
+    attributes:
+      label: Version and environment
+      description: Paste the traceback here too, if there is one.
+      value: |
+        - OS:
+        - Python / MATLAB version:
+        - Package version or commit SHA:

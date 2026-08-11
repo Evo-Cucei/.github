@@ -1,0 +1,47 @@
+name: 🔬 Reproducibility report
+description: You ran the code and could not reproduce the reported results.
+labels: ["reproducibility"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        These reports are **valuable to us**, not a complaint. Thank you for
+        spending the compute.
+
+  - type: input
+    id: claim
+    attributes:
+      label: Which result
+      description: Table, figure or metric from the paper or README you tried to reproduce.
+      placeholder: "Table 3, mean IoU on BSDS500"
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_got
+    attributes:
+      label: Reported vs. obtained
+      value: |
+        | Metric | Reported | Obtained | Runs | Seeds |
+        | --- | --- | --- | --- | --- |
+        |  |  |  |  |  |
+    validations:
+      required: true
+
+  - type: textarea
+    id: how
+    attributes:
+      label: How you ran it
+      description: Commands and config, plus any deviation from the documented procedure.
+      render: shell
+    validations:
+      required: true
+
+  - type: textarea
+    id: env
+    attributes:
+      label: Environment and hardware
+      value: |
+        - Commit SHA:
+        - Python / MATLAB version:
+        - CPU / GPU and runtime:
